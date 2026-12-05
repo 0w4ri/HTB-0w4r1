@@ -1,0 +1,4 @@
+ID, USERNAME, PASSWORD, NAME, EMAIL, LAST_LOGIN_TIMESTAMP, ALGORITHM
+1, admin, $2a$07$swgdj000a66bjvM9FBoirexte1LzJRHjbZOHolFsmhqLwmuUWt9/S, John, john@runner.htb, 1716886630773, BCRYPT
+2, matthew, $2a$07$Vkcvah7ooKkDH8cC85jgFuEVGZunGzbUgDToQo5YHZc.49cCKbY2O, Matthew, matthew@runner.htb, 1709150421438, BCRYPT
+11, city_adminfc2l, $2a$07$VahAl0Rc4uO4uaH.zNvt/u9wUcJObReDS0HU/wgoKDnRVSYDP3aKu, , angry-admin@funnybunny.org, 1716886651909, BCRYPT

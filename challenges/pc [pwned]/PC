@@ -1,0 +1,16 @@
+ports: 22, 50051
+$ nc 10.129.39.55 50051
+--> grpc; grpciui
+
+token: b'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoia2V2Z28iLCJleHAiOjE2ODQ3MTA2MjJ9.RURovGIbSumxzmFUdbIJsPiHrYEuyDh-bNR1RKOG5Fo'
+id: 845
+
+payload:
+"id" --> sqli
+
+admin:admin
+sau:HereIsYourPassWord1431
+
+127.0.0.1:9666
+$ ssh -L 8000:10.129.92.154:9666 sau@10.129.92.154
+--> msf>linux/http/pyload_js2py_exec

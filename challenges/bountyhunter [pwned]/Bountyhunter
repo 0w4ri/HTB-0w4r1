@@ -1,0 +1,8 @@
+user: development
+pass: m19RoAU0hP41A1sTsq6K
+
+--> ssh development@10.10.11.100
+create file.md
+chmod 777 file.md
+sudo /usr/bin/python3.8 /opt/skytrain_inc/ticketValidator.py 
+>file.md

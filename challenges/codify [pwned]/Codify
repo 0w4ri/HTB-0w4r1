@@ -1,0 +1,10 @@
+codify.htb
+The vm2 library --> CVE-2023-30547
+/editor: CVE-2023-30547-POC
+
+svc$ cat /var/www/contacts/tickets.db
+joshua$2a$12$SOn8Pf6z8fO/nVsNbAAequ/P6vLRJJl7gCUEiYBU2iLHn4G/p/Zw2
+joshua@spongebob1
+
+joshua$ python3 privesc.py
+root:kljh12k3jhaskjh12kjh3

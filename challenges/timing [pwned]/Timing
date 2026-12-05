@@ -1,0 +1,9 @@
+user: aaron
+pass: S3cr3t_unGu3ss4bl3_p422w0Rd
+
+$ ssh-keygen
+$ mv index.pub index.html
+
+aaron@timing$ mv axelrc .axelrc
+aaron@timing$ sudo netuils
+HTTP: http://10.10.14.157:80

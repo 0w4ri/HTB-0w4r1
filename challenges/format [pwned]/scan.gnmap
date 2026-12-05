@@ -1,0 +1,4 @@
+# Nmap 7.93 scan initiated Wed May 24 14:23:19 2023 as: nmap -sC -sV -p22,80,3000 -oA /home/kevink/htb/format/scan 10.10.11.213
+Host: 10.10.11.213 ()	Status: Up
+Host: 10.10.11.213 ()	Ports: 22/open/tcp//ssh//OpenSSH 8.4p1 Debian 5+deb11u1 (protocol 2.0)/, 80/open/tcp//http//nginx 1.18.0/, 3000/open/tcp//http//nginx 1.18.0/
+# Nmap done at Wed May 24 14:23:32 2023 -- 1 IP address (1 host up) scanned in 13.37 seconds

